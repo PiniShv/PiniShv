@@ -12,14 +12,14 @@
   <a href="https://x.com/pinishv"><img alt="X" src="https://img.shields.io/badge/@pinishv-0D1B2A?style=for-the-badge&logo=x&logoColor=34D399"></a>
   <a href="https://t.me/by_pini"><img alt="Telegram channel" src="https://img.shields.io/badge/Telegram-0D1B2A?style=for-the-badge&logo=telegram&logoColor=34D399"></a>
   <a href="https://www.youtube.com/@pinishv"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-0D1B2A?style=for-the-badge&logo=youtube&logoColor=34D399"></a>
-  <a href="mailto:pini@pinishv.com"><img alt="Email" src="https://img.shields.io/badge/Email-0D1B2A?style=for-the-badge&logo=gmail&logoColor=34D399"></a>
+  <a href="mailto:contact@pinishv.com"><img alt="Email" src="https://img.shields.io/badge/Email-0D1B2A?style=for-the-badge&logo=gmail&logoColor=34D399"></a>
 </p>
 
 ## 👋 Hi, I'm Pini
 
-I lead AI transformation at a global SaaS platform. My job is to change how **100+ engineers** work, now that AI does much of the execution.
+I drive AI enablement at a global SaaS company. I change how engineering teams work, now that AI does much of the execution.
 
-I build the systems behind that change: agents that **investigate bugs**, **write and review code**, **check changes**, and **run operational workflows**. The goal is not to replace engineers. It is to remove the repetitive work, so they can do real engineering.
+I build the systems behind that change: agents that **investigate bugs**, **write and review code**, **check changes**, and **run operational workflows**. The **whole engineering org** uses them, and so do product, customer success and more. The goal is not to replace engineers. It is to remove the repetitive work, so they can do real engineering.
 
 I joined that company as **employee #5**. I built the test framework, the CI/CD, the first deploy pipeline and the first monitoring, and I flew to Ukraine to hire our offshore team. When AI agents became good enough, I treated them the way I treated infrastructure back then: not a trend to watch, but a capability to run in production.
 
@@ -85,7 +85,7 @@ If you read one piece, make it this one. Then hand it to your leadership team.
 
 ### [aidentity](https://github.com/PiniShv/aidentity)
 
-Run two accounts of the same Mac app at the same time. Work Claude and personal Claude, side by side, both signed in.
+Run several accounts of the same Mac app at the same time: an admin account kept apart from your everyday one, or a clean profile for testing.
 
 One shell script. No daemon, nothing in the background.
 
@@ -96,13 +96,15 @@ brew install pinishv/tap/aidentity
 </td>
 <td width="50%" valign="top">
 
-### [Claude Export Reader](https://github.com/PiniShv/AnthropicReader)
+### [MergeStory](https://github.com/PiniShv/MergeStory)
 
-Read a Claude team data export in your browser: every person, conversation, artifact, project and memory.
+Turn a pull request into a short narrated video: what changed, why, and what to review.
 
-One HTML file. Works offline. Nothing is uploaded.
+Made on your machine. It stays there until you share it.
 
-**[Download v1.0.0 →](https://github.com/PiniShv/AnthropicReader/releases/latest)**
+```bash
+npm install -g mergestory
+```
 
 </td>
 </tr>
@@ -110,21 +112,7 @@ One HTML file. Works offline. Nothing is uploaded.
 
 ## 🧰 What I work with
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cgo%2Cbash%2Cswift%2Cnodejs%2Creact%2Cnextjs%2Caws%2Cgcp%2Ccloudflare%2Cterraform%2Ckubernetes%2Cdocker%2Cgithubactions%2Cgrafana&perline=8&theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cgo%2Cbash%2Cswift%2Cnodejs%2Creact%2Cnextjs%2Caws%2Cgcp%2Ccloudflare%2Cterraform%2Ckubernetes%2Cdocker%2Cgithubactions%2Cgrafana&perline=8&theme=light">
-  <img alt="Python, TypeScript, Go, Bash, Swift, Node.js, React, Next.js, AWS, GCP, Cloudflare, Terraform, Kubernetes, Docker, GitHub Actions, Grafana" src="https://skillicons.dev/icons?i=py%2Cts%2Cgo%2Cbash%2Cswift%2Cnodejs%2Creact%2Cnextjs%2Caws%2Cgcp%2Ccloudflare%2Cterraform%2Ckubernetes%2Cdocker%2Cgithubactions%2Cgrafana&perline=8&theme=dark">
-</picture>
-
-On top of that sits the agent layer: coding agents, MCP integrations, evaluation pipelines, approval gates, and the observability that makes agents safe to run in production.
-
-## 🐍 Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PiniShv/PiniShv/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PiniShv/PiniShv/output/github-snake.svg">
-  <img alt="A snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/PiniShv/PiniShv/output/github-snake-dark.svg" width="100%">
-</picture>
+I work on the agent layer: coding agents, MCP integrations, evaluation pipelines, approval gates, and the observability that makes agents safe to run in production.
 
 ## 🤝 Let's talk
 
