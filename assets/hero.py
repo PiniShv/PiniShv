@@ -16,7 +16,7 @@ MONO = 'ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mo
 LABEL = "PINI SHVARTSMAN — TECHNOLOGY LEADER · AI TRANSFORMATION &amp; AUTONOMOUS ENGINEERING"
 LINE1 = "The agent writes the code."
 LINE2A, LINE2B = "The engineer ", "owns the outcome"
-SUB = "I drive AI enablement at a global SaaS company. All of engineering uses the tools I build."
+SUB = "I lead AI enablement and transformation at a global SaaS company."
 
 # Widths measured with the macOS system font. textLength pins them, so the
 # cursor lands in the same place whatever font the viewer's system picks.

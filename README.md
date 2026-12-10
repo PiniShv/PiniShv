@@ -17,7 +17,7 @@
 
 ## 👋 Hi, I'm Pini
 
-I drive AI enablement at a global SaaS company. I change how engineering teams work, now that AI does much of the execution.
+I lead AI enablement and transformation at a global SaaS company. I change how engineering teams work, now that AI does much of the execution.
 
 I build the systems behind that change: agents that **investigate bugs**, **write and review code**, **check changes**, and **run operational workflows**. The **whole engineering org** uses them, and so do product, customer success and more. The goal is not to replace engineers. It is to remove the repetitive work, so they can do real engineering.
 
